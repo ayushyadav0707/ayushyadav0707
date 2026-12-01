@@ -49,6 +49,7 @@ I'm a second-year AI & ML student who builds things — from quick scripts to fu
 
 | Project | What it's about | Stack |
 | --- | --- | --- |
+| [KSP](https://github.com/ayushyadav0707/Airlock) | Airlock is a content moderation prototype that screens images and short videos before publication, routes uncertain cases to human review, and records the evidence behind each decision. | Python, JS, AI/ML |
 | [KSP](https://github.com/ayushyadav0707/KSP) | Real-time crime intelligence platform powered by multi-agent AI, neural forecasting, and graph network analysis. | TypeScript, AI/ML |
 | [Employa](https://github.com/ayushyadav0707/Employa) | Full-stack HRMS — auth, attendance, leave management, and payroll in one place. | TypeScript |
 
