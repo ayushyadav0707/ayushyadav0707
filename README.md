@@ -51,8 +51,9 @@ I'm a second-year AI & ML student who builds things — from quick scripts to fu
 | --- | --- | --- |
 | [Airlock](https://github.com/ayushyadav0707/Airlock) | Airlock is a content moderation prototype that screens images and short videos before publication, routes uncertain cases to human review, and records the evidence behind each decision. | Python, JS, AI/ML |
 | [KSP](https://github.com/ayushyadav0707/KSP) | Real-time crime intelligence platform powered by multi-agent AI, neural forecasting, and graph network analysis. | TypeScript, AI/ML |
-| [Femwise](https://github.com/ayushyadav0707/femwise) | FemWise is an Android wellness app for people with PCOS. Track your cycle and symptoms, scan ingredient labels for plain-language reviews, and follow guided self-care routines. | Dart, Python, Flutter |
 | [Counter Fact](https://github.com/ayushyadav0707/counter_fact) | It is a visual regression testing tool for vision-language models (VLMs) that detects bar-chart errors and reduces them to smaller, reproducible test cases. | Python, TypeScript |
+| [Merge Lens](https://github.com/ayushyadav0707/merge_lens) | Ranks Python tests by which ones covered the changed lines, so developers know what to run first. |Python |
+| [Femwise](https://github.com/ayushyadav0707/femwise) | FemWise is an Android wellness app for people with PCOS. Track your cycle and symptoms, scan ingredient labels for plain-language reviews, and follow guided self-care routines. | Dart, Python, Flutter |
 
 
 ## Currently learning
